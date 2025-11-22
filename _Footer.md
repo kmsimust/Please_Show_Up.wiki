@@ -30,13 +30,9 @@ Detailed use case descriptions including main flows and alternate flows.
 
 📊 System Analysis & Design
 
-Domain Diagram
-
-High-level domain model showing key entities and relationships.
-
 Software Design Diagram
 
-Architecture diagrams, sequence diagrams, class diagrams, and flowcharts.
+[database](url) [Ui](url)
 
 Mockup UI
 
@@ -46,7 +42,7 @@ Early UI wireframes and mockups representing core user flows.
 
 Coding Guidelines
 
-Code style rules for backend pep8 for front js convention, naming conventions, and folder structure standards.
+Code style rules: use pep8, and folder structure standards django and react.
 
 📑 Presentations
 
